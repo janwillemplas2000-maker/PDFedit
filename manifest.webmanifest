@@ -1,0 +1,48 @@
+{
+ "name": "PDF-werkplaats – Gemeente Rijssen-Holten",
+ "short_name": "PDF-werkplaats",
+ "description": "Offline PDF-lezer en -bewerker: samenvoegen, bewerken, stempelen, censureren, opmerkingen en tekstherkenning.",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f3f3f6",
+ "theme_color": "#900055",
+ "lang": "nl",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "file_handlers": [
+  {
+   "action": "./",
+   "accept": {
+    "application/pdf": [
+     ".pdf"
+    ]
+   },
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ],
+   "launch_type": "single-client"
+  }
+ ]
+}
